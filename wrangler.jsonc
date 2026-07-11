@@ -7,11 +7,19 @@
 	"name": "accounting-app",
 	"main": "worker/index.ts",
 	"compatibility_date": "2026-07-10",
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "accounting_app",
+      		"database_id": "419729d8-0521-47f2-b3cc-b12e65c06fe0"
+		},
+	],
 	"assets": {
 		"not_found_handling": "single-page-application"
 	},
 	"observability": {
-		"enabled": true
+		"enabled": true,
+		"head_sampling_rate": 1
 	},
 	"upload_source_maps": true,
 	"compatibility_flags": [

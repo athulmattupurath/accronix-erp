@@ -1,0 +1,1 @@
+ALTER TABLE `companies` ADD `logo_data_url` text;
